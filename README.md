@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Solo Entrepreneur Development Curriculum
 
-## Getting Started
+A Next.js app that presents a **curriculum for startup solo entrepreneurs**: key ideas from an interview (video transcript) on programming in the AI era, no-code tools, and revenue development, combined with research and organized by category with step-by-step instructions.
 
-First, run the development server:
+## What’s inside
+
+- **Curriculum tables** – Concepts by category (Mindset, CS in AI era, No-Code, Security, Career, Solo Revenue, etc.) with Step | Concept | Source | Instruction.
+- **How-to summary** – Actionable steps from the transcript (treat coding as a tool, invest in dev knowledge, own the big picture, etc.).
+- **Sources** – Each row tagged as **Transcript** (interview) or **Research** (external findings).
+
+## Quick start
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+See **[QUICKSTART.md](./QUICKSTART.md)** for minimal steps.  
+See **[MANUAL.md](./MANUAL.md)** for how to use the app and curriculum.  
+See **[TUTORIAL.md](./TUTORIAL.md)** for a learning tutorial.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Scripts
 
-## Learn More
+| Command       | Description                |
+|---------------|----------------------------|
+| `npm run dev` | Start dev server (port 3000) |
+| `npm run build` | Production build          |
+| `npm run start` | Start production server   |
+| `npm run lint`  | Run ESLint                |
 
-To learn more about Next.js, take a look at the following resources:
+## Project structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+src/
+  app/          # Next.js App Router (page, layout, globals)
+  data/         # curriculum.ts, how-to-summary.ts
+docs/
+  ads/          # Ad copy: Facebook, Instagram, Threads, Blogger, Naver, Tistory, WordPress, Newsletter, Email
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Root: **README.md**, **MANUAL.md**, **TUTORIAL.md**, **QUICKSTART.md**
 
-## Deploy on Vercel
+## Tech
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **Next.js 16** (App Router)
+- **React 19**, **TypeScript**, **Tailwind CSS**
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## License
+
+Private / use as needed.
